@@ -1,0 +1,30 @@
+{
+  "name": "@page-agent/desktop",
+  "version": "1.0.0",
+  "description": "Page Agent Desktop App for Mac",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "build": {
+    "appId": "com.page-agent.desktop",
+    "mac": {
+      "category": "public.app-category.productivity"
+    }
+  },
+  "devDependencies": {
+    "electron": "^34.3.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "@page-agent/core": "^1.7.1",
+    "@page-agent/llms": "^1.7.1",
+    "zod": "^3.23.8"
+  }
+}
